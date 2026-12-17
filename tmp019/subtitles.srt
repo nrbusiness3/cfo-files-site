@@ -1,0 +1,1075 @@
+1
+00:00:00,000 --> 00:00:02,394
+December twenty-eighth, two thousand eighteen.
+
+2
+00:00:02,682 --> 00:00:04,565
+Three days after Christmas.
+
+3
+00:00:04,965 --> 00:00:07,902
+Sears, the store that printed America's Christmas
+
+4
+00:00:07,902 --> 00:00:09,772
+wish list for sixty years,
+
+5
+00:00:09,772 --> 00:00:11,202
+is bankrupt.
+
+6
+00:00:11,603 --> 00:00:12,938
+And the man who ran it into
+
+7
+00:00:12,938 --> 00:00:14,694
+bankruptcy makes an offer.
+
+8
+00:00:14,982 --> 00:00:17,454
+Four point four billion dollars,
+
+9
+00:00:17,454 --> 00:00:18,815
+to buy it back.
+
+10
+00:00:19,215 --> 00:00:20,330
+Why would he want it?
+
+11
+00:00:20,330 --> 00:00:21,758
+And how do you lose the company
+
+12
+00:00:21,758 --> 00:00:23,511
+that was Amazon a hundred years before
+
+13
+00:00:23,511 --> 00:00:24,570
+Amazon?
+
+14
+00:00:24,970 --> 00:00:26,064
+Stay with us.
+
+15
+00:00:26,224 --> 00:00:27,350
+By the end of this file,
+
+16
+00:00:27,350 --> 00:00:28,627
+you'll know the one line in the
+
+17
+00:00:28,627 --> 00:00:30,464
+accounts that showed it coming.
+
+18
+00:00:30,864 --> 00:00:33,247
+This is The CFO Files.
+
+19
+00:00:34,447 --> 00:00:36,165
+It starts in eighteen eighty-six,
+
+20
+00:00:36,165 --> 00:00:38,502
+at a railroad station in Minnesota.
+
+21
+00:00:38,901 --> 00:00:41,246
+A station agent named Richard Sears got
+
+22
+00:00:41,246 --> 00:00:43,176
+a box of watches nobody wanted.
+
+23
+00:00:43,336 --> 00:00:44,834
+He sold them, by mail,
+
+24
+00:00:44,834 --> 00:00:46,021
+to other agents.
+
+25
+00:00:46,250 --> 00:00:48,189
+Then he teamed up with a watchmaker,
+
+26
+00:00:48,189 --> 00:00:49,643
+Alvah Roebuck.
+
+27
+00:00:50,043 --> 00:00:52,133
+Most Americans lived on farms,
+
+28
+00:00:52,133 --> 00:00:53,668
+far from any store.
+
+29
+00:00:53,956 --> 00:00:56,315
+So Sears sent the shop to them:
+
+30
+00:00:56,475 --> 00:00:57,731
+a catalog.
+
+31
+00:00:57,961 --> 00:00:59,308
+You picked from the book,
+
+32
+00:00:59,308 --> 00:01:01,049
+mailed your order with the money,
+
+33
+00:01:01,049 --> 00:01:03,060
+and the goods came by train.
+
+34
+00:01:03,460 --> 00:01:05,863
+By eighteen ninety-six it was a thick
+
+35
+00:01:05,863 --> 00:01:07,747
+book people called the Big Book.
+
+36
+00:01:08,034 --> 00:01:10,217
+Everything, from a shirt to a whole
+
+37
+00:01:10,217 --> 00:01:11,230
+house.
+
+38
+00:01:11,630 --> 00:01:13,906
+In the nineteen twenties Sears opened real
+
+39
+00:01:13,906 --> 00:01:14,732
+stores.
+
+40
+00:01:14,892 --> 00:01:16,646
+For decades it was the biggest store
+
+41
+00:01:16,646 --> 00:01:17,658
+in America.
+
+42
+00:01:17,946 --> 00:01:20,279
+Its Chicago tower was the tallest building
+
+43
+00:01:20,279 --> 00:01:21,304
+in the world.
+
+44
+00:01:21,704 --> 00:01:24,119
+And in nineteen thirty-three came a catalog
+
+45
+00:01:24,119 --> 00:01:26,615
+just for Christmas, later called the Wish
+
+46
+00:01:26,615 --> 00:01:27,221
+Book.
+
+47
+00:01:27,509 --> 00:01:29,694
+Kids circled the toys they wanted.
+
+48
+00:01:29,761 --> 00:01:31,224
+For millions of families,
+
+49
+00:01:31,224 --> 00:01:32,910
+Christmas started there.
+
+50
+00:01:34,110 --> 00:01:35,808
+But the store was getting old.
+
+51
+00:01:36,037 --> 00:01:38,127
+Discount chains like Kmart,
+
+52
+00:01:38,127 --> 00:01:40,623
+then Walmart, sold the same things for
+
+53
+00:01:40,623 --> 00:01:41,311
+less.
+
+54
+00:01:41,598 --> 00:01:44,327
+In nineteen ninety, Walmart passed Sears as
+
+55
+00:01:44,327 --> 00:01:46,384
+the biggest retailer in the country.
+
+56
+00:01:46,784 --> 00:01:49,364
+Meanwhile Sears was busy building something else.
+
+57
+00:01:49,594 --> 00:01:51,245
+It had founded Allstate,
+
+58
+00:01:51,358 --> 00:01:54,461
+an insurer, back in nineteen thirty-one.
+
+59
+00:01:54,861 --> 00:01:57,580
+In nineteen eighty-one it bought Dean Witter,
+
+60
+00:01:57,613 --> 00:02:00,062
+a stockbroker, and Coldwell Banker,
+
+61
+00:02:00,062 --> 00:02:01,296
+which sold homes.
+
+62
+00:02:01,525 --> 00:02:03,188
+Then it launched a credit card:
+
+63
+00:02:03,476 --> 00:02:04,721
+Discover.
+
+64
+00:02:05,121 --> 00:02:06,955
+These were good businesses.
+
+65
+00:02:06,955 --> 00:02:08,363
+Most of them still are.
+
+66
+00:02:08,650 --> 00:02:10,813
+The problem wasn't the businesses.
+
+67
+00:02:10,972 --> 00:02:12,122
+It was where the money and the
+
+68
+00:02:12,122 --> 00:02:15,166
+attention went, while the stores got older.
+
+69
+00:02:15,566 --> 00:02:17,389
+So in nineteen ninety-two,
+
+70
+00:02:17,389 --> 00:02:19,897
+Sears lost about three point nine billion
+
+71
+00:02:19,897 --> 00:02:23,243
+dollars, the biggest loss in its history.
+
+72
+00:02:23,643 --> 00:02:25,724
+Sears pulled back to retail.
+
+73
+00:02:25,791 --> 00:02:27,556
+It let go of the stockbroker,
+
+74
+00:02:27,556 --> 00:02:29,796
+the card, the homes business,
+
+75
+00:02:29,796 --> 00:02:31,819
+and in the end Allstate too.
+
+76
+00:02:32,292 --> 00:02:35,195
+Remember that move: keep the weak part,
+
+77
+00:02:35,195 --> 00:02:36,939
+let go of the jewels.
+
+78
+00:02:37,339 --> 00:02:39,580
+And on January twenty-fifth,
+
+79
+00:02:39,580 --> 00:02:43,774
+nineteen ninety-three, Sears killed the Big Book.
+
+80
+00:02:44,247 --> 00:02:47,454
+A hundred and thirteen stores closed.
+
+81
+00:02:47,742 --> 00:02:50,031
+Fifty thousand jobs went.
+
+82
+00:02:50,431 --> 00:02:52,744
+Eighteen months later, near Seattle,
+
+83
+00:02:52,811 --> 00:02:54,680
+a man started a company to sell
+
+84
+00:02:54,680 --> 00:02:57,202
+books by mail, on the internet.
+
+85
+00:02:57,432 --> 00:02:58,456
+Amazon.
+
+86
+00:02:58,686 --> 00:03:00,474
+Sears had the right idea a hundred
+
+87
+00:03:00,474 --> 00:03:02,424
+years early, and threw it away a
+
+88
+00:03:02,424 --> 00:03:03,773
+year too soon.
+
+89
+00:03:04,174 --> 00:03:05,277
+If you want to see how this
+
+90
+00:03:05,277 --> 00:03:07,021
+story ends, and others like it,
+
+91
+00:03:07,053 --> 00:03:08,879
+subscribe to the channel.
+
+92
+00:03:10,078 --> 00:03:11,857
+Now meet the man from the opening.
+
+93
+00:03:11,889 --> 00:03:14,478
+Eddie Lampert started his own investment fund,
+
+94
+00:03:14,478 --> 00:03:16,443
+ESL, in nineteen eighty-eight.
+
+95
+00:03:16,672 --> 00:03:19,009
+It managed money for rich clients.
+
+96
+00:03:19,409 --> 00:03:20,721
+In two thousand two,
+
+97
+00:03:20,721 --> 00:03:22,395
+Kmart went bankrupt.
+
+98
+00:03:22,683 --> 00:03:24,601
+Lampert bought its debts cheap.
+
+99
+00:03:24,970 --> 00:03:26,630
+When Kmart came out in two thousand
+
+100
+00:03:26,630 --> 00:03:29,338
+three, those debts turned into shares.
+
+101
+00:03:29,498 --> 00:03:31,265
+Kmart was his.
+
+102
+00:03:31,666 --> 00:03:33,828
+Sears was cheap on the stock market.
+
+103
+00:03:34,197 --> 00:03:35,590
+But it was rich in brands and
+
+104
+00:03:35,590 --> 00:03:39,387
+buildings: Kenmore, Craftsman, DieHard,
+
+105
+00:03:39,387 --> 00:03:41,618
+and hundreds of stores it owned.
+
+106
+00:03:42,018 --> 00:03:44,108
+So in March two thousand five,
+
+107
+00:03:44,108 --> 00:03:45,852
+Kmart bought Sears.
+
+108
+00:03:46,012 --> 00:03:48,418
+About eleven point nine billion dollars:
+
+109
+00:03:48,531 --> 00:03:50,206
+five point four in cash,
+
+110
+00:03:50,366 --> 00:03:52,992
+six point five in Kmart shares.
+
+111
+00:03:53,392 --> 00:03:54,925
+The new company, Sears Holdings,
+
+112
+00:03:54,925 --> 00:03:56,820
+had almost four thousand stores.
+
+113
+00:03:57,397 --> 00:03:59,142
+Lampert was its chairman.
+
+114
+00:03:59,301 --> 00:04:01,124
+Wall Street called him the next Warren
+
+115
+00:04:01,124 --> 00:04:02,044
+Buffett.
+
+116
+00:04:03,244 --> 00:04:04,837
+But here's where the money went.
+
+117
+00:04:05,067 --> 00:04:06,869
+In two thousand seven,
+
+118
+00:04:06,936 --> 00:04:09,409
+Sears spent five hundred eighty million dollars
+
+119
+00:04:09,409 --> 00:04:10,689
+on its stores.
+
+120
+00:04:11,689 --> 00:04:13,953
+And two point nine billion buying back
+
+121
+00:04:13,953 --> 00:04:15,114
+its own shares.
+
+122
+00:04:15,114 --> 00:04:16,765
+Five times as much.
+
+123
+00:04:17,165 --> 00:04:19,441
+A buyback means the company uses its
+
+124
+00:04:19,441 --> 00:04:21,136
+cash to buy its own shares from
+
+125
+00:04:21,136 --> 00:04:21,963
+the market.
+
+126
+00:04:22,250 --> 00:04:24,108
+Fewer shares, so each one is worth
+
+127
+00:04:24,108 --> 00:04:25,446
+a bigger slice.
+
+128
+00:04:25,845 --> 00:04:27,705
+But the stores stayed the same:
+
+129
+00:04:27,993 --> 00:04:30,097
+old carpets, old shelves.
+
+130
+00:04:30,326 --> 00:04:32,860
+From the merger to two thousand twelve,
+
+131
+00:04:32,927 --> 00:04:35,237
+the stores got three point seven billion
+
+132
+00:04:35,237 --> 00:04:36,006
+dollars.
+
+133
+00:04:36,294 --> 00:04:38,491
+Buybacks got about six billion.
+
+134
+00:04:38,891 --> 00:04:40,600
+Meanwhile, look at Amazon.
+
+135
+00:04:40,760 --> 00:04:42,896
+In two thousand seven it sold fourteen
+
+136
+00:04:42,896 --> 00:04:44,931
+point eight billion dollars of goods.
+
+137
+00:04:45,300 --> 00:04:47,822
+Sears, fifty point seven.
+
+138
+00:04:48,222 --> 00:04:49,418
+By two thousand eleven,
+
+139
+00:04:49,418 --> 00:04:51,162
+Amazon had passed Sears.
+
+140
+00:04:51,322 --> 00:04:53,551
+And that year Sears lost three point
+
+141
+00:04:53,551 --> 00:04:55,063
+one billion dollars.
+
+142
+00:04:56,263 --> 00:04:58,251
+By two thousand seventeen,
+
+143
+00:04:58,318 --> 00:05:00,677
+Amazon sold a hundred seventy-eight billion.
+
+144
+00:05:00,965 --> 00:05:03,243
+Sears, sixteen point seven.
+
+145
+00:05:04,243 --> 00:05:06,484
+From two thousand eleven to two thousand
+
+146
+00:05:06,484 --> 00:05:09,795
+seventeen, Sears lost money every single year.
+
+147
+00:05:09,955 --> 00:05:12,068
+About ten point nine billion dollars in
+
+148
+00:05:12,068 --> 00:05:12,849
+all.
+
+149
+00:05:13,249 --> 00:05:14,784
+Now the line we promised.
+
+150
+00:05:15,014 --> 00:05:17,104
+In every company's accounts there's one called
+
+151
+00:05:17,104 --> 00:05:18,917
+cash from operations.
+
+152
+00:05:19,077 --> 00:05:21,213
+It's the money the business itself brings
+
+153
+00:05:21,213 --> 00:05:23,570
+in, after paying for goods,
+
+154
+00:05:23,570 --> 00:05:24,966
+staff and rent.
+
+155
+00:05:25,966 --> 00:05:28,369
+At Sears, that line was negative every
+
+156
+00:05:28,369 --> 00:05:30,113
+year from two thousand eleven.
+
+157
+00:05:30,401 --> 00:05:32,270
+Eight and a half billion dollars,
+
+158
+00:05:32,270 --> 00:05:35,036
+gone, just running the stores.
+
+159
+00:05:35,436 --> 00:05:37,003
+And the money spent on the stores
+
+160
+00:05:37,003 --> 00:05:38,861
+fell from about five hundred million a
+
+161
+00:05:38,861 --> 00:05:41,116
+year to just eighty million.
+
+162
+00:05:41,516 --> 00:05:43,118
+So how did Sears keep paying its
+
+163
+00:05:43,118 --> 00:05:43,864
+bills?
+
+164
+00:05:44,024 --> 00:05:45,884
+It sold the family silver.
+
+165
+00:05:46,357 --> 00:05:48,636
+First, in two thousand fourteen,
+
+166
+00:05:48,749 --> 00:05:50,992
+Lands' End, the clothing brand.
+
+167
+00:05:51,280 --> 00:05:53,323
+Before it left, it paid Sears a
+
+168
+00:05:53,323 --> 00:05:55,753
+five hundred million dollar dividend.
+
+169
+00:05:56,040 --> 00:05:58,652
+Then its shares went to Sears shareholders,
+
+170
+00:05:58,652 --> 00:06:00,800
+and Lampert's fund ended up with almost
+
+171
+00:06:00,800 --> 00:06:01,685
+half.
+
+172
+00:06:02,085 --> 00:06:03,826
+In two thousand fifteen,
+
+173
+00:06:03,826 --> 00:06:05,037
+the biggest piece.
+
+174
+00:06:05,324 --> 00:06:07,669
+Sears sold two hundred thirty-five of its
+
+175
+00:06:07,669 --> 00:06:09,228
+stores to a new company,
+
+176
+00:06:09,295 --> 00:06:13,059
+Seritage, for two point seven billion.
+
+177
+00:06:13,459 --> 00:06:14,727
+What was the money for?
+
+178
+00:06:14,957 --> 00:06:16,712
+The annual report says it:
+
+179
+00:06:16,745 --> 00:06:19,519
+to reduce debt, fund the pension plan,
+
+180
+00:06:19,519 --> 00:06:21,832
+and to absorb operating losses.
+
+181
+00:06:22,232 --> 00:06:24,078
+And then Sears paid rent,
+
+182
+00:06:24,078 --> 00:06:26,261
+about a hundred thirty-four million dollars a
+
+183
+00:06:26,261 --> 00:06:29,212
+year, to stay in its own stores.
+
+184
+00:06:29,613 --> 00:06:31,854
+In two thousand seventeen,
+
+185
+00:06:31,854 --> 00:06:36,338
+Craftsman, the tools every American garage knew.
+
+186
+00:06:36,916 --> 00:06:39,737
+Stanley Black and Decker paid five hundred
+
+187
+00:06:39,737 --> 00:06:41,551
+twenty-five million up front,
+
+188
+00:06:41,838 --> 00:06:44,009
+and two hundred fifty million more three
+
+189
+00:06:44,009 --> 00:06:45,185
+years later.
+
+190
+00:06:45,584 --> 00:06:47,351
+Just like in nineteen ninety-three:
+
+191
+00:06:47,720 --> 00:06:48,963
+keep the weak part,
+
+192
+00:06:48,963 --> 00:06:50,382
+sell the jewels.
+
+193
+00:06:50,782 --> 00:06:53,336
+Meanwhile, Lampert's fund lent Sears money,
+
+194
+00:06:53,336 --> 00:06:54,871
+backed by its real estate.
+
+195
+00:06:55,159 --> 00:06:57,272
+In a bankruptcy, a lender with that
+
+196
+00:06:57,272 --> 00:06:59,373
+kind of guarantee gets paid before almost
+
+197
+00:06:59,373 --> 00:07:00,688
+anyone else.
+
+198
+00:07:01,888 --> 00:07:05,002
+On October fifteenth, two thousand eighteen,
+
+199
+00:07:05,034 --> 00:07:06,883
+Sears filed for bankruptcy.
+
+200
+00:07:07,112 --> 00:07:09,144
+The day before, Lampert stepped down as
+
+201
+00:07:09,144 --> 00:07:10,273
+chief executive.
+
+202
+00:07:10,503 --> 00:07:12,258
+He stayed on as chairman.
+
+203
+00:07:12,658 --> 00:07:13,912
+Under the Christmas lights,
+
+204
+00:07:13,912 --> 00:07:15,331
+the board had to choose.
+
+205
+00:07:15,619 --> 00:07:17,209
+Shut everything down and sell off the
+
+206
+00:07:17,209 --> 00:07:19,357
+pieces, or sell the company as it
+
+207
+00:07:19,357 --> 00:07:20,288
+was.
+
+208
+00:07:20,689 --> 00:07:23,641
+On December twenty-eighth, Lampert's new company,
+
+209
+00:07:23,673 --> 00:07:26,218
+Transform Holdco, made its offer.
+
+210
+00:07:26,506 --> 00:07:29,248
+About four point four billion dollars.
+
+211
+00:07:30,248 --> 00:07:31,676
+And here's the answer to our first
+
+212
+00:07:31,676 --> 00:07:32,352
+question.
+
+213
+00:07:32,640 --> 00:07:34,486
+About one point three billion of that
+
+214
+00:07:34,486 --> 00:07:36,311
+price wasn't new money.
+
+215
+00:07:36,541 --> 00:07:38,387
+It was paid with debts Sears already
+
+216
+00:07:38,387 --> 00:07:39,272
+owed him.
+
+217
+00:07:39,671 --> 00:07:41,810
+Think of buying your neighbor's house,
+
+218
+00:07:41,877 --> 00:07:43,096
+and paying part of it with the
+
+219
+00:07:43,096 --> 00:07:44,887
+money he already owes you.
+
+220
+00:07:45,287 --> 00:07:48,773
+On January seventeenth, Lampert won the auction.
+
+221
+00:07:49,002 --> 00:07:50,964
+On February eighth, the judge approved the
+
+222
+00:07:50,964 --> 00:07:51,629
+sale.
+
+223
+00:07:51,916 --> 00:07:53,660
+Sears was his again.
+
+224
+00:07:54,860 --> 00:07:56,685
+So did Lampert win or lose?
+
+225
+00:07:56,915 --> 00:07:57,997
+Some of both.
+
+226
+00:07:58,227 --> 00:08:01,571
+He lost: he was Sears's biggest shareholder,
+
+227
+00:08:01,571 --> 00:08:04,627
+and those shares ended up almost worthless.
+
+228
+00:08:05,027 --> 00:08:06,655
+But he protected himself.
+
+229
+00:08:06,943 --> 00:08:09,047
+His loans were backed by buildings.
+
+230
+00:08:09,207 --> 00:08:11,354
+His fund owned almost half of Lands'
+
+231
+00:08:11,354 --> 00:08:13,549
+End, and it was a top owner
+
+232
+00:08:13,549 --> 00:08:15,119
+of Seritage too.
+
+233
+00:08:15,519 --> 00:08:18,459
+After the bankruptcy, Sears sued him.
+
+234
+00:08:18,859 --> 00:08:20,798
+It claimed about two billion dollars,
+
+235
+00:08:20,798 --> 00:08:22,609
+saying the best pieces had been taken
+
+236
+00:08:22,609 --> 00:08:23,169
+out.
+
+237
+00:08:23,747 --> 00:08:25,514
+Lampert always denied it.
+
+238
+00:08:26,514 --> 00:08:28,325
+In twenty twenty-two it ended with a
+
+239
+00:08:28,325 --> 00:08:31,834
+settlement: one hundred seventy-five million dollars.
+
+240
+00:08:32,203 --> 00:08:33,770
+Insurers paid most of it,
+
+241
+00:08:33,770 --> 00:08:35,956
+and nobody admitted wrongdoing.
+
+242
+00:08:36,355 --> 00:08:38,340
+No court ever decided whether it was
+
+243
+00:08:38,340 --> 00:08:40,488
+bad management or a plan that served
+
+244
+00:08:40,488 --> 00:08:41,721
+his fund first.
+
+245
+00:08:41,951 --> 00:08:42,964
+We can't either.
+
+246
+00:08:43,542 --> 00:08:44,645
+What we can show is where the
+
+247
+00:08:44,645 --> 00:08:45,704
+money went.
+
+248
+00:08:46,904 --> 00:08:49,423
+Today, there are about five Sears stores
+
+249
+00:08:49,423 --> 00:08:51,098
+left in the whole country.
+
+250
+00:08:51,498 --> 00:08:54,357
+Most people say Amazon killed Sears.
+
+251
+00:08:54,517 --> 00:08:56,049
+But Sears had the catalog,
+
+252
+00:08:56,049 --> 00:08:58,383
+the brands, the stores and a century
+
+253
+00:08:58,383 --> 00:08:59,639
+of customers.
+
+254
+00:09:00,039 --> 00:09:01,702
+It wasn't beaten in a day.
+
+255
+00:09:01,989 --> 00:09:03,986
+Twice, it kept the weak part and
+
+256
+00:09:03,986 --> 00:09:06,276
+sold the jewels to cover the losses.
+
+257
+00:09:06,676 --> 00:09:08,510
+So here's the line to look at
+
+258
+00:09:08,510 --> 00:09:10,266
+in any company's accounts.
+
+259
+00:09:10,554 --> 00:09:12,402
+Cash from operations.
+
+260
+00:09:12,632 --> 00:09:14,907
+If it's negative year after year,
+
+261
+00:09:14,907 --> 00:09:16,846
+and the cash comes from selling buildings
+
+262
+00:09:16,846 --> 00:09:19,008
+and brands, watch out.
+
+263
+00:09:19,238 --> 00:09:21,339
+The company is selling its future to
+
+264
+00:09:21,339 --> 00:09:22,712
+pay for today.
+
+265
+00:09:23,112 --> 00:09:24,540
+That's a fact you can check,
+
+266
+00:09:24,540 --> 00:09:25,541
+not advice.
+
+267
+00:09:25,701 --> 00:09:28,699
+This was The CFO Files on Sears.
+
+268
+00:09:29,099 --> 00:09:30,806
+Subscribe, so you don't miss the next
+
+269
+00:09:30,806 --> 00:09:31,667
+file.
